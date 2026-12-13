@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Alannah monogram: geometric "A" with a terracotta crossbar dot.
+       Keep all artwork inside the central 66% (x,y 174-850) for adaptive icons. -->
+  <rect width="1024" height="1024" fill="#121316"/>
+  <path d="M512 214 L772 810 H690 L512 392 L334 810 H252 Z" fill="#F4F4F6"/>
+  <circle cx="512" cy="640" r="46" fill="#D96B43"/>
+</svg>

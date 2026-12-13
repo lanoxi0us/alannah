@@ -1,0 +1,5 @@
+# Copy to android/key.properties (git-ignored) after creating the keystore.
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=/absolute/path/to/alannah-upload-key.jks
